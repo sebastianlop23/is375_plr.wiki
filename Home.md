@@ -1,4 +1,4 @@
-# Welcome to the IS 373 Mideterm Project wiki!
+# Welcome to the IS 373 Midterm Project wiki!
 
 ## Agile Doc Index
 
